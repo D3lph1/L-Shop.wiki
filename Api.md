@@ -118,7 +118,7 @@ http://example.ru/api/signup
 Предположим, что мы хотим зарегистрировать пользователя *GeraltOfRivia* с адресом электронной почты
 *GeraltOfRivia@sapkovskiy.pl*, паролем *LambertLambert*, выдать ему 100 рублей на счет и
 мгновенно активировать. В этом случае строка будет такой (Секретный ключ - *kR6rrpgUO2Hn3*aI?1~vHwvd~KcVUFIB*,
-разделитель - *:*): *kR6rrpgUO2Hn3*aI?1~vHwvd~KcVUFIB:GeraltOfRivia:GeraltOfRivia@sapkovskiy.pl:LambertLambert:100:1:0*.
+разделитель - *:*): *kR6rrpgUO2Hn3*aI?1~vHwvd~KcVUFIB:GeraltOfRivia:GeraltOfRivia@sapkovskiy.pl:LambertLambert: 100:1:0*.
 Так как значения таких параметром, как force_activate и admin являются логическими, то мы передаем в них либо ноль(*0*),
 либо - единицу(*1*). Если взять хэш от этой строки алгоритмом sha256, то получим нечто следующее:
 **592c19f8b889e33b9693f14957b341502728e5d3d281a53c3f032e93449bd154**.
