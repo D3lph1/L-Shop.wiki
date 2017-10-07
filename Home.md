@@ -1,7 +1,7 @@
 # Welcome to the L-shop wiki!
 
 <p align="center">
-![Logo](https://camo.githubusercontent.com/97ffb8e3374bef4f8f952b87efabfd5ef7ec665a/687474703a2f2f6939302e666173747069632e72752f6269672f323031372f303330392f39632f31636562623865306537306134333262373131303262663230333334343539632e706e67)
+<img src ="http://i90.fastpic.ru/big/2017/0309/9c/1cebb8e0e70a432b71102bf20334459c.png">
 </p>
 
 ### Choose documentation language:
