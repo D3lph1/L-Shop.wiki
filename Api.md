@@ -133,4 +133,5 @@ http://example.ru/api/signup?username=GeraltOfRivia&email=GeraltOfRivia@sapkovsk
 | username already exists | 1        | Пользователь с таким логином уже существует                   |
 | email already exists    | 2        | Пользователь с таким адресом электронной почты уже существует |
 | unable to create user   | 3        | Не удалось создать пользователя по техническим причинам       |
+| invalid  username       | 4        | Имя пользователя невалидно                                    |
 | success                 | 0        | Пользователь успешно зарегистрирован                          |
