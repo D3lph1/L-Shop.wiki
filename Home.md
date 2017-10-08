@@ -1,4 +1,4 @@
-# Welcome to the L-shop wiki!
+# Welcome to the L-Shop wiki!
 
 <p align="center">
 <img src ="http://i90.fastpic.ru/big/2017/0309/9c/1cebb8e0e70a432b71102bf20334459c.png">
