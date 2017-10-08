@@ -44,23 +44,23 @@ server {
 4) Dump the tables from the database / dump folder. Import the file into the database. Depending on which file you choose, this will be the original content.
 5) Rename the .env.example file to .env
 6) Open the .env file and configure:
-    + APP_NAME - The name of the application.
-    + APP_URL - Site address
-    + APP_LOCALE - Site language ("en" or "ru")
+    * APP_NAME - The name of the application.
+    * APP_URL - Site address
+    * APP_LOCALE - Site language ("en" or "ru")
 
-    + DB_HOST - The address of the database server.
-    + DB_PORT - Database server port.
-    + DB_USERNAME - Database user name.
-    + DB_PASSWORD - The password of the database user.
-    + DB_PREFIX - Table prefix. If you do not know what it is, leave it as it is.
+    * DB_HOST - The address of the database server.
+    * DB_PORT - Database server port.
+    * DB_USERNAME - Database user name.
+    * DB_PASSWORD - The password of the database user.
+    * DB_PREFIX - Table prefix. If you do not know what it is, leave it as it is.
 
-    + MAIL_HOST - The address of the mail server *.
-    + MAIL_PORT - Postal Serial Port.
-    + MAIL_USERNAME - Username of the mail user.
-    + MAIL_PASSWORD - Mail user password.
-    + MAIL_ENCRYPTION - Connection encryption algorithm (Available: ssl, tls. The second is preferable).
-    + MAIL_FROM_ADDRESS - The address of the author of letters.
-    + MAIL_FROM_NAME - The name of the author of the letters.
+    * MAIL_HOST - The address of the mail server *.
+    * MAIL_PORT - Postal Serial Port.
+    * MAIL_USERNAME - Username of the mail user.
+    * MAIL_PASSWORD - Mail user password.
+    * MAIL_ENCRYPTION - Connection encryption algorithm (Available: ssl, tls. The second is preferable).
+    * MAIL_FROM_ADDRESS - The address of the author of letters.
+    * MAIL_FROM_NAME - The name of the author of the letters.
 
 > I recommend using gmail as a service. I did not have any problems with it (The only thing to do is to install the checkbox on this page: https://myaccount.google.com/lesssecureapps).
 7) Create a new user. You can do it with: <br>
