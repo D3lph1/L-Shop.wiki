@@ -78,6 +78,9 @@ In the l-shop an administrator is already registered, you can enter under his ac
 ## Configuring Payment Aggregators
 You will need to specify in the settings of payment aggregators information for interaction with the L-Shop.
 
+
+Of course, you need to replace example.com with the domain of your application.
+
 * Robokassa:
     * Result URL: http://example.ru/payment/result/robokassa
     * Success Url: http://example.ru/payment/success/robokassa
