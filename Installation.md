@@ -79,14 +79,14 @@ In the l-shop an administrator is already registered, you can enter under his ac
 You will need to specify in the settings of payment aggregators information for interaction with the L-Shop.
 
 * Robokassa:
-    * Result URL: http://example.ru/payment/result/robokassa
-    * Success Url: http://example.ru/payment/success/robokassa
-    * Fail Url: http://example.ru/payment/error/robokassa
-    * Method of query execution: any.
+    * Result URL: http://example.ru/payment/result/robokassa
+    * Success Url: http://example.ru/payment/success/robokassa
+    * Fail Url: http://example.ru/payment/error/robokassa
+    * Request method: any.
 
 * Interkassa:
-    * Url interactions: http://example.ru/payment/result/interkassa
-    * Successful payment URL: http://example.ru/payment/success/interkassa
-    * URL of unsuccessful payment: http://example.ru/payment/error/interkassa
-    * URL of payment expectation: http://example.ru/payment/wait/interkassa
-    * Method of query execution: any.
+    * Url interactions: http://example.ru/payment/result/interkassa
+    * Successful payment URL: http://example.ru/payment/success/interkassa
+    * URL of unsuccessful payment: http://example.ru/payment/error/interkassa
+    * URL of payment expectation: http://example.ru/payment/wait/interkassa
+    * Request method: any.
