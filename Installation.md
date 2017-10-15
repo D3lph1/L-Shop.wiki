@@ -38,12 +38,13 @@ server {
 ```
 
 ## Installing the system
-1) Install the composer dependency manager (https://getcomposer.org/).
-2) Download the archive from https://github.com/D3lph1/L-shop and unpack it to any convenient location on the server.
-3) Go to the directory with the unpacked L-Shop and run the command _composer install_. Wait until the completion of the installation of dependencies (files are many and they weigh a lot (For the site), so downloading can be long).
-4) Dump the tables from the database / dump folder. Import the file into the database. Depending on which file you choose, this will be the original content.
-5) Rename the .env.example file to .env
-6) Open the .env file and configure:
+1) [Read the system requirements](https://github.com/D3lph1/L-shop/wiki/System-requirements) and make sure that all necessary components are installed on the server.
+2) Install the composer dependency manager (https://getcomposer.org/).
+3) Download the archive from https://github.com/D3lph1/L-shop and unpack it to any convenient location on the server.
+4) Go to the directory with the unpacked L-Shop and run the command _composer install_. Wait until the completion of the installation of dependencies (files are many and they weigh a lot (For the site), so downloading can be long).
+5) Dump the tables from the database / dump folder. Import the file into the database. Depending on which file you choose, this will be the original content.
+6) Rename the .env.example file to .env
+7) Open the .env file and configure:
     * APP_NAME - The name of the application.
     * APP_URL - Site address
     * APP_LOCALE - Site language ("en" or "ru")
@@ -63,13 +64,13 @@ server {
     * MAIL_FROM_NAME - The name of the author of the letters.
 
 > I recommend using gmail as a service. I did not have any problems with it (The only thing to do is to install the checkbox on this page: https://myaccount.google.com/lesssecureapps).
-7) Create a new user. You can do it with: <br>
+8) Create a new user. You can do it with: <br>
 "_php artisan user: create username email@gmail.com password123 --activate --admin_" <br>
     * username is the username,
     * email@gmail.com - email of the user,
     * password123 - password. <br>
 In the l-shop an administrator is already registered, you can enter under his account (User name: admin password: admin). Do not forget to delete it or change the data.
-8) Go to Administration>Management>Security and execute what is written there under "Key Generator".
+9) Go to Administration>Management>Security and execute what is written there under "Key Generator".
 10) Go to Administration>Management>Security and specify the RECAPTCHA keys.
 11) Go to Administration>Management>Payments and specify the data from the ROBOKASSA service.
 12) Go to Administration>Management>Optimize and update the cache of routes and configs. This should have a positive impact on application performance.
