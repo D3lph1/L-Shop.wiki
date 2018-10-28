@@ -10,6 +10,6 @@
 #### [English language](https://github.com/D3lph1/L-shop/wiki/Menu)
 
 
-### Choose EXPERIMENTAL VERSION documentation language:
+### Choose EXPERIMENTAL VERSION (1.0.0-beta1) documentation language:
 #### [Русский язык](https://l-shop.gitbook.io/documentation)
 #### [English language](https://l-shop.gitbook.io/documentation-en)
