@@ -12,4 +12,4 @@
 
 ### Choose EXPERIMENTAL VERSION (1.0.0-beta2) documentation language:
 #### [Русский язык](https://l-shop.gitbook.io/documentation)
-#### [English language](https://l-shop.gitbook.io/documentation-en)
+#### [English language](https://l-shop-en.gitbook.io/documentation)
